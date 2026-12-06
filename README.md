@@ -1,10 +1,20 @@
 # agent-skills
 
-Storage for agent skills I use and want to reinstall quickly. Each skill is a folder `skills/<name>/` with a `SKILL.md`.
+Storage for agent skills I use and want to reinstall quickly. Each skill lives in `skills/<category>/<name>/` with a `SKILL.md`; copied skills also carry `SOURCE.md` (upstream link) and the upstream license.
+
+## Skills
+
+| Category | Skill | Source |
+| --- | --- | --- |
+| design | [baseline-ui](skills/design/baseline-ui) | [ibelick/skills](https://github.com/ibelick/skills) |
+| design | [create-design-md](skills/design/create-design-md) | [ibelick/skills](https://github.com/ibelick/skills) |
+| design | [extract-taste](skills/design/extract-taste) | [ibelick/skills](https://github.com/ibelick/skills) |
+| design | [improve-ui](skills/design/improve-ui) | [ibelick/skills](https://github.com/ibelick/skills) |
+| agents | [prune-agent-instructions](skills/agents/prune-agent-instructions) | [@poteto on X](https://x.com/poteto/status/2128595523787431957) |
 
 ## Install
 
-Uses the [`skills` CLI](https://github.com/vercel-labs/skills), which links skills into Claude Code, Codex, Cursor and other agents.
+Uses the [`skills` CLI](https://github.com/vercel-labs/skills), which links skills into Claude Code, Codex, Cursor and other agents. It finds skills in nested category folders.
 
 ```bash
 npx skills add DimaPhil/agent-skills --list            # show available skills
@@ -15,4 +25,4 @@ npx skills update -g                                   # pull newer versions
 
 ## Add a skill
 
-Put it in `skills/<name>/SKILL.md` with `name` and `description` frontmatter. For a skill copied from another repository, keep its license file and note the source in the folder.
+Put it in `skills/<category>/<name>/SKILL.md` with `name` and `description` frontmatter, and add a row to the table above. For a copied skill, add `SOURCE.md` with the upstream link and keep its license file.
