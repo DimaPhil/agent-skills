@@ -1,6 +1,7 @@
 ---
 name: prune-agent-instructions
 description: Audit agent-facing text in a repository (AGENTS.md, CLAUDE.md, skills, cursor rules, spec docs), move enforceable rules into lints, types and tests, and keep only what a blinded ablation eval proves useful. Use only when explicitly asked to audit, prune or evaluate agent instructions or skills.
+disable-model-invocation: true
 ---
 
 # Prune agent instructions

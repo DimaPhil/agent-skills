@@ -1,6 +1,7 @@
 ---
 name: determinism-techniques
 description: Catalog of techniques that move agent judgment into deterministic code (codebase shape, static analysis, testing, formal methods, runtime checks, feedback loops), used to research and explain a technique or to audit which ones a repository uses and which to add next. Use when asked how to make agent output more predictable through code rather than prompts, or about any technique in the list.
+disable-model-invocation: true
 ---
 
 # Determinism techniques

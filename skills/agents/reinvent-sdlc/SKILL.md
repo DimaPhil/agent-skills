@@ -1,6 +1,7 @@
 ---
 name: reinvent-sdlc
 description: Audit a repository and redesign its development lifecycle so coding agents can ship reliably without a human babysitting each attempt; push recurring guidance into architecture, types, lints and CI instead of prose, add self-verification paths, formal-verification targets, rule ablations and one feedback loop. Use only when explicitly invoked.
+disable-model-invocation: true
 ---
 
 # Reinvent the SDLC for agents

@@ -1,6 +1,7 @@
 ---
 name: distill-standing-rules
 description: Review the choices the user made in recent agent sessions (default the past 7 days), find consistent patterns, and propose high-precision deterministic rules or standing directions so agents stop asking for the same decisions. Built to run weekly. Use only when explicitly invoked or from a scheduled run.
+disable-model-invocation: true
 ---
 
 # Distill standing rules from my choices

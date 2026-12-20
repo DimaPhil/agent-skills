@@ -2,6 +2,8 @@
 
 Storage for agent skills I use and want to reinstall quickly. Each skill lives in `skills/<category>/<name>/` with a `SKILL.md`; copied skills also carry `SOURCE.md` (upstream link) and the upstream license.
 
+Every skill runs only when invoked explicitly (for example `/babysit-pr` in Claude Code or `$babysit-pr` in Codex); agents never pick one up on their own.
+
 ## Skills
 
 | Category | Skill | Source |
@@ -16,6 +18,7 @@ Storage for agent skills I use and want to reinstall quickly. Each skill lives i
 | agents | [distill-standing-rules](skills/agents/distill-standing-rules) | [@kunchenguid on X](https://x.com/kunchenguid/status/2133636717689339941) |
 | engineering | [find-10x-speedup](skills/engineering/find-10x-speedup) | [@davidsenra on X](https://x.com/davidsenra/status/2132138745126363163) (Tobi Lütke) |
 | engineering | [determinism-techniques](skills/engineering/determinism-techniques) | [@poteto on X](https://x.com/poteto/status/2130046873268334977) |
+| engineering | [babysit-pr](skills/engineering/babysit-pr) | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) and private team tools, merged |
 
 ## Install
 
@@ -30,4 +33,4 @@ npx skills update -g                                   # pull newer versions
 
 ## Add a skill
 
-Put it in `skills/<category>/<name>/SKILL.md` with `name` and `description` frontmatter, and add a row to the table above. For a copied skill, add `SOURCE.md` with the upstream link and keep its license file.
+Put it in `skills/<category>/<name>/SKILL.md` with `name`, `description` and `disable-model-invocation: true` frontmatter, add `agents/openai.yaml` with `policy:` / `allow_implicit_invocation: false` for Codex, and add a row to the table above. For a copied skill, add `SOURCE.md` with the upstream link and keep its license file.

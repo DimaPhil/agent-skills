@@ -1,6 +1,7 @@
 ---
 name: harness-token-efficiency
 description: Lower an LLM agent harness's price-weighted token cost per completed task without hurting quality, by measuring a baseline and then tuning the system prompt, tool definitions, cache layout, tool results, compaction, subagents and per-model fit. Use when working on an agent harness's cost or token usage.
+disable-model-invocation: true
 ---
 
 # Improve this agent harness's token efficiency
