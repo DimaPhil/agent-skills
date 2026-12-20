@@ -15,6 +15,7 @@ Storage for agent skills I use and want to reinstall quickly. Each skill lives i
 | agents | [harness-token-efficiency](skills/agents/harness-token-efficiency) | [@ericzakariasson on X](https://x.com/ericzakariasson/status/2102853511637774551) |
 | agents | [distill-standing-rules](skills/agents/distill-standing-rules) | [@kunchenguid on X](https://x.com/kunchenguid/status/2133636717689339941) |
 | engineering | [find-10x-speedup](skills/engineering/find-10x-speedup) | [@davidsenra on X](https://x.com/davidsenra/status/2132138745126363163) (Tobi Lütke) |
+| engineering | [determinism-techniques](skills/engineering/determinism-techniques) | [@poteto on X](https://x.com/poteto/status/2130046873268334977) |
 
 ## Install
 
