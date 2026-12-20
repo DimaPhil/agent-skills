@@ -11,6 +11,7 @@ Storage for agent skills I use and want to reinstall quickly. Each skill lives i
 | design | [extract-taste](skills/design/extract-taste) | [ibelick/skills](https://github.com/ibelick/skills) |
 | design | [improve-ui](skills/design/improve-ui) | [ibelick/skills](https://github.com/ibelick/skills) |
 | agents | [prune-agent-instructions](skills/agents/prune-agent-instructions) | [@poteto on X](https://x.com/poteto/status/2128595523787431957) |
+| engineering | [find-10x-speedup](skills/engineering/find-10x-speedup) | [@davidsenra on X](https://x.com/davidsenra/status/2132138745126363163) (Tobi Lütke) |
 
 ## Install
 
